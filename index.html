@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Personal academic and research portfolio of Ridwan Akmal.">
+    <title>Ridwan Akmal | Academic Portfolio</title>
+
+    <!-- ICONS: Font Awesome is used for the profile links and theme toggle. -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- STYLESHEET: Keep all visual styling in this separate file. -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- THEME INITIALIZATION: Apply the saved/system theme before the page is displayed. -->
+    <script>
+        (() => {
+            try {
+                const savedTheme = localStorage.getItem('portfolio-theme');
+                const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.dataset.theme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+            } catch (error) {
+                document.documentElement.dataset.theme = 'light';
+            }
+        })();
+    </script>
+
+    <!-- JAVASCRIPT: defer waits until the HTML has been parsed. -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <!-- THEME TOGGLE: JavaScript updates the icon, accessibility labels, and saved preference. -->
+    <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Switch to dark mode"
+        aria-pressed="false"
+        title="Switch theme"
+    >
+        <i class="fa-solid fa-moon" id="theme-icon" aria-hidden="true"></i>
+    </button>
+
+    <div class="site-layout">
+        <!-- =========================================================
+             SIDEBAR / PROFILE
+             EDIT HERE: Replace the profile photo, role, affiliation,
+             email address, social URLs, and CV path with your own details.
+             Keep the photo file beside index.html or update its src path.
+        ========================================================== -->
+        <aside class="profile-sidebar" aria-label="Profile information">
+            <div class="profile-inner">
+                <img
+                    class="profile-photo"
+                    src="wisuda-edited.png"
+                    alt="Portrait of Ridwan Akmal"
+                >
+
+                <div class="profile-heading">
+                    <h1>Ridwan Akmal</h1>
+                    <p class="profile-role">Data Analyst &amp; AI Researcher</p>
+                    <p class="profile-affiliation">Universitas Gadjah Mada</p>
+                </div>
+
+                <a class="profile-email" href="mailto:ridwan.akmal0202@ugm.ac.id">
+                    ridwan.akmal0202[at]ugm.ac.id
+                </a>
+
+                <!-- SOCIAL LINKS: Replace each # with the corresponding public profile URL. -->
+                <nav class="social-links" aria-label="Social and academic profiles">
+                    <a href="#" aria-label="Google Scholar" title="Google Scholar">
+                        <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="GitHub" title="GitHub">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="LinkedIn" title="LinkedIn">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="#" aria-label="Kaggle" title="Kaggle">
+                        <i class="fa-brands fa-kaggle" aria-hidden="true"></i>
+                    </a>
+                </nav>
+
+                <!-- CV BUTTON: Add your latest PDF in the project folder and update this filename. -->
+                 <!-- BTW DI HIDE DULU BLM JADI CV BARUNYA -->
+                <!-- <a class="cv-link" href="ridwan-akmal-cv.pdf" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                    <span>Curriculum Vitae</span>
+                </a>-->
+            </div>
+        </aside>
+
+        <!-- =========================================================
+             MAIN CONTENT
+             EDIT HERE: Replace the placeholder content in each section.
+             Every section below has a comment showing what to update.
+        ========================================================== -->
+        <main class="main-content">
+            <!-- ABOUT ME: Keep research interests in this introduction if/when you want to mention them. -->
+            <section class="content-section" id="about">
+                <p class="section-eyebrow">INTRODUCTION</p>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-body about-copy">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+                        posuere, sapien at consequat tincidunt, justo neque feugiat erat,
+                        vitae volutpat nibh lectus non lorem.
+                    </p>
+                    <p>
+                        Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                        accusantium doloremque laudantium. Use this paragraph for your
+                        professional background, current research interests, and long-term goals.
+                    </p>
+                </div>
+            </section>
+
+            <!-- =====================================================
+                 SELECTED PROJECTS
+                 PROJECT ITEM: Duplicate the article to add another project.
+                 Keep exactly ONE main action link per project (e.g. Code OR PDF).
+                 Change the link label and href to match the destination.
+            ====================================================== -->
+            <section class="content-section" id="projects">
+                <p class="section-eyebrow">SELECTED WORK</p>
+                <h2 class="section-title">Papers &amp; Projects</h2>
+
+                <!-- PROJECT 1: Replace the image/diagram, title, metadata, summary, tags, and single action link. -->
+                <article class="project-item">
+                    <div class="project-visual" role="img" aria-label="Placeholder for a project image or method diagram">
+                        <span>Project image / diagram</span>
+                    </div>
+                    <div class="project-details">
+                        <h3 class="project-title">Project Title Goes Here</h3>
+                        <p class="project-meta">Personal project · 2026</p>
+                        <p class="project-description">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                            Describe the problem, approach, and the most meaningful result
+                            in two or three concise sentences.
+                        </p>
+                        <div class="tag-list" aria-label="Project topics">
+                            <span class="tag">Topic</span>
+                            <span class="tag">Method</span>
+                            <span class="tag">Technology</span>
+                        </div>
+
+                        <!-- MAIN PROJECT LINK: Keep only one. Example: Code, PDF, Paper, or Demo. -->
+                        <div class="project-links">
+                            <a class="text-link" href="#" target="_blank" rel="noopener noreferrer">
+                                Code <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- =====================================================
+                 EXPERIENCE
+                 ADD ENTRY: Duplicate .timeline-item and create a matching modal below.
+                 UX NOTE: Click the role title (not a repeated "More details" label) to open its modal.
+            ====================================================== -->
+            <section class="content-section" id="experience">
+                <p class="section-eyebrow">PROFESSIONAL BACKGROUND</p>
+                <h2 class="section-title">Experience</h2>
+
+                <!-- EXPERIENCE ENTRY 1: Update role, organization, dates, and its matching modal. -->
+                <article class="timeline-item">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="timeline-content">
+                        <div class="timeline-heading">
+                            <div class="timeline-title-group">
+                                <button
+                                    class="timeline-title-trigger"
+                                    type="button"
+                                    data-modal="modal-experience-1"
+                                    aria-haspopup="dialog"
+                                >
+                                    <span>Position / Role</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                                </button>
+                                <p class="timeline-organization">Organization Name</p>
+                            </div>
+                            <span class="timeline-date">Month YYYY – Present</span>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- EDUCATION: Add the official degree/program name, thesis, and advisor. -->
+            <section class="content-section" id="education">
+                <p class="section-eyebrow">ACADEMIC BACKGROUND</p>
+                <h2 class="section-title">Education</h2>
+
+                <!-- EDUCATION ENTRY 1: Duplicate .timeline-item for another degree or academic program. -->
+                <article class="timeline-item">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="timeline-content">
+                        <div class="timeline-heading">
+                            <div class="timeline-title-group">
+                                <h3>Bachelor of Applied Science</h3>
+                                <p class="timeline-organization">Universitas Gadjah Mada</p>
+                            </div>
+                            <span class="timeline-date">YYYY – YYYY</span>
+                        </div>
+                        <div class="education-details">
+                            <p><strong>Thesis: Implementation and Analysis of Transformer-Based Hadoop Distributed File System Anomaly Detection Using FP16</strong> </p>
+                            <p><strong>Advisor:</strong> Ir. Yuris Mulya Saputra, S.T., M.Sc., Ph.D., IPM. </p>
+                        </div>
+                    </div>
+                </article>
+
+                 <article class="timeline-item">
+                    <span class="timeline-marker" aria-hidden="true"></span>
+                    <div class="timeline-content">
+                        <div class="timeline-heading">
+                            <div class="timeline-title-group">
+                                <h3>Bachelor of Applied Science</h3>
+                                <p class="timeline-organization">Universitas Gadjah Mada</p>
+                            </div>
+                            <span class="timeline-date">YYYY – YYYY</span>
+                        </div>
+                        <div class="education-details">
+                            <p><strong>Thesis: Implementation and Analysis of Transformer-Based Hadoop Distributed File System Anomaly Detection Using FP16</strong> </p>
+                            <p><strong>Advisor:</strong> Ir. Yuris Mulya Saputra, S.T., M.Sc., Ph.D., IPM. </p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <!-- AWARDS: Link each award title directly to its certificate (e.g. Google Drive). -->
+            <section class="content-section" id="awards">
+                <p class="section-eyebrow">RECOGNITION</p>
+                <h2 class="section-title">Awards</h2>
+                <ul class="simple-list">
+                    <!-- AWARD 1: Replace # with the shareable certificate URL. -->
+                    <li>
+                        <div>
+                            <a class="award-link" href="#" target="_blank" rel="noopener noreferrer">
+                                Award or Achievement Title
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <span class="list-detail">Organization / Event · YYYY</span>
+                        </div>
+                    </li>
+
+                    <!-- AWARD 2: Duplicate this item for another award/certificate. -->
+                    <li>
+                        <div>
+                            <a class="award-link" href="#" target="_blank" rel="noopener noreferrer">
+                                Another Award or Achievement
+                                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                            </a>
+                            <span class="list-detail">Organization / Event · YYYY</span>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- OPTIONAL: Add a separate Teaching & Community section here if you have relevant entries. -->
+
+            <footer class="site-footer">
+                <p>© <span id="current-year">2026</span> Ridwan Akmal. Built with care.</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- =========================================================
+         EXPERIENCE MODALS
+         EDIT HERE: Add the full role description, responsibilities,
+         selected contributions, tools, and methods inside the modal body.
+         For another role, duplicate this modal and match its ID to data-modal.
+    ========================================================== -->
+    <div class="modal-overlay" id="modal-experience-1" aria-hidden="true">
+        <section
+            class="modal-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modal-experience-1-title"
+            tabindex="-1"
+        >
+            <button class="modal-close" type="button" aria-label="Close details">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            </button>
+            <p class="section-eyebrow">EXPERIENCE DETAILS</p>
+            <h2 id="modal-experience-1-title">Position / Role</h2>
+            <p class="modal-subtitle">Organization Name · Month YYYY – Present</p>
+            <div class="modal-body">
+                <p>
+                    <strong>Overview:</strong> Lorem ipsum dolor sit amet, consectetur
+                    adipiscing elit. Describe the scope of the role and the team or product
+                    you contributed to.
+                </p>
+                <p>
+                    <strong>Responsibilities:</strong> Add the main responsibilities,
+                    projects handled, and relevant technical contributions.
+                </p>
+                <p><strong>Tools &amp; Methods:</strong> Tool one, tool two, and tool three.</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
