@@ -236,8 +236,11 @@ button {
    MAIN CONTENT & SECTION HEADINGS
 ========================================================= */
 .main-content {
-    min-width: 0;
-    padding-top: 2px;
+    text-align: left;
+    text-wrap: pretty;
+    line-height: 1.8;
+    max-width: 85ch;
+    margin-bottom: 1.2rem;
 }
 
 .content-section {
